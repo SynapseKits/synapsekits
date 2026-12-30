@@ -58,8 +58,10 @@ No account required.
 - **Website:** https://synapsekits.com
 - **Plugin Catalog:** https://synapsekits.com/plugins
 - **Press Kit:** https://synapsekits.com/press
+- **X (Twitter):** https://x.com/SynapseKits
+- **TikTok:** https://www.tiktok.com/@synapse.kits
 - **YouTube:** https://www.youtube.com/@synapsekits
-- **KVR Audio:** https://www.kvraudio.com/developer/synapse-kits
 - **Instagram:** https://www.instagram.com/synapsekits
 - **Reddit:** https://www.reddit.com/user/SynapseKits
+- **KVR Audio:** https://www.kvraudio.com/developer/synapse-kits
 - **Contact:** cam@synapsekits.com
