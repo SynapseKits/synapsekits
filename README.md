@@ -59,7 +59,7 @@ No account required.
 - **Plugin Catalog:** https://synapsekits.com/plugins
 - **Press Kit:** https://synapsekits.com/press
 - **X (Twitter):** https://x.com/SynapseKits
-- **TikTok:** https://www.tiktok.com/@synapse.kits
+- **TikTok:** https://www.tiktok.com/@synapsekits
 - **YouTube:** https://www.youtube.com/@synapsekits
 - **Instagram:** https://www.instagram.com/synapsekits
 - **Reddit:** https://www.reddit.com/user/SynapseKits
