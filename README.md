@@ -10,6 +10,7 @@ No iLok, no license key.
 - **[SynapseKits Bleed](https://synapsekits.com/plugins/synapse-bleed)** — Saturation and distortion with Keep Lows sub-bass preservation ([YouTube Demo](https://youtu.be/RNlo20p0FyA)).
 - **[SynapseKits EQ](https://synapsekits.com/plugins/synapse-eq)** — 7-band parametric EQ with per-band Mid/Side, dynamic bands, band solo, and linear-phase mode ([YouTube Demo](https://youtu.be/rHcfDfJpbBQ)).
 - **[SynapseKits Reverb](https://synapsekits.com/plugins/synapse-reverb)** — Algorithmic stereo reverb with modulated tails, early reflections, 3-band decay, ducking, and freeze ([YouTube Demo](https://youtu.be/UqrIOzwEHVc)).
+- **[SynapseKits Soundgreatifier](https://synapsekits.com/plugins/synapse-soundgreatifier)** - Free one-knob Soundgoodizer-style maximizer with 4 modes, Keep Lows sub-bass preservation, and 2x oversampling ([YouTube Demo](https://youtu.be/dhrs36pmA5k)).
 - **[SynapseKits Stereo Imager](https://synapsekits.com/plugins/synapse-stereo-imager)** — Stereo shaping with Width, Mid/Side routing, Mono Lows crossover, and live vectorscope ([YouTube Demo](https://youtu.be/XpkyGHvX65c)).
 - **[SynapseKits Tune](https://synapsekits.com/plugins/synapse-tune)** — Real-time vocal pitch correction with key detection, formant shift, MIDI input, and low-latency mode ([YouTube Demo](https://youtu.be/ROGONg_f2so)).
 
